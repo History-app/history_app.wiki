@@ -9,5 +9,4 @@ Slackへの招待URLがメールに送られてきていると思うので、そ
 <br></br>
 <img src="https://github.com/user-attachments/assets/64f36039-0bde-46c4-b609-dcfb03a789d5" width="300" alt="Image">
 <br></br>
-
-
+<h2>ここまで<h2>
